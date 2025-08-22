@@ -1,5 +1,4 @@
-# Detecting Deception in Disinformation Across Languages: The Role of
-Linguistic Markers
+# Detecting Deception in Disinformation Across Languages: The Role of Linguistic Markers
 
 
 ---
